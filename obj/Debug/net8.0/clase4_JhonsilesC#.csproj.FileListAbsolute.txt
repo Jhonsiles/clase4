@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\bin\Debug\net8.0\clase4_JhonsilesC#.exe
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\bin\Debug\net8.0\clase4_JhonsilesC#.deps.json
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\bin\Debug\net8.0\clase4_JhonsilesC#.runtimeconfig.json
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\bin\Debug\net8.0\clase4_JhonsilesC#.dll
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\bin\Debug\net8.0\clase4_JhonsilesC#.pdb
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\clase4_JhonsilesC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\clase4_JhonsilesC#.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\clase4_JhonsilesC#.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\clase4_JhonsilesC#.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\clase4_JhonsilesC#.dll
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\refint\clase4_JhonsilesC#.dll
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\clase4_JhonsilesC#.pdb
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\clase4_JhonsilesC#.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\clase4_JhonsilesC#\obj\Debug\net8.0\ref\clase4_JhonsilesC#.dll
